@@ -603,9 +603,9 @@ DESCRIPTION:Regular Season • Week 11\nHome • Neutral site\nVenue: Estad
 END:VEVENT
 BEGIN:VEVENT
 UID:football-calendar-college-football-osu-7758fb4b98f39a2a@local
-DTSTAMP:20261104T224141Z
-LAST-MODIFIED:20261104T224141Z
-SEQUENCE:12
+DTSTAMP:20261203T185431Z
+LAST-MODIFIED:20261203T185431Z
+SEQUENCE:13
 SUMMARY:Michigan at Ohio State Buckeyes
 TRANSP:TRANSPARENT
 CATEGORIES:Football\,college-football\,Ohio State Buckeyes
@@ -613,8 +613,8 @@ DTSTART:20261128T170000Z
 DTEND:20261128T203000Z
 LOCATION:Ohio Stadium\, Columbus\, Ohio
 URL:https://ohiostatebuckeyes.com/sports/football/schedule/text
-DESCRIPTION:Regular Season\nHome\nVenue: Ohio Stadium\nTV/stream: FOX\, Fox
-  One\nSource: https://ohiostatebuckeyes.com/sports/football/schedule/text
+DESCRIPTION:Regular Season\nHome\nVenue: Ohio Stadium\nSource: https://ohio
+ statebuckeyes.com/sports/football/schedule/text
 END:VEVENT
 BEGIN:VEVENT
 UID:football-calendar-nfl-401873091@local
@@ -650,9 +650,9 @@ DESCRIPTION:Regular Season • Week 12\nAway\nVenue: SoFi Stadium\nTV/strea
 END:VEVENT
 BEGIN:VEVENT
 UID:football-calendar-nfl-401873095@local
-DTSTAMP:20261126T010157Z
-LAST-MODIFIED:20261126T010157Z
-SEQUENCE:7
+DTSTAMP:20261203T185431Z
+LAST-MODIFIED:20261203T185431Z
+SEQUENCE:8
 SUMMARY:San Francisco 49ers at New York Giants
 TRANSP:TRANSPARENT
 CATEGORIES:Football\,nfl\,San Francisco 49ers
@@ -661,15 +661,15 @@ DTEND:20261206T211500Z
 LOCATION:MetLife Stadium\, East Rutherford\, NJ\, USA
 URL:https://www.espn.com/nfl/game/_/gameId/401873095/49ers-giants
 DESCRIPTION:Regular Season • Week 13\nAway\nVenue: MetLife Stadium\nTV/st
- ream: Fox\nNFL playoff picture (updated 2026-11-25):\nRecord: 9-1\nCurrent
-  playoff seed: No. 1 (provisional)\nSource: https://www.espn.com/nfl/game/
- _/gameId/401873095/49ers-giants
+ ream: Fox\nNFL playoff picture (updated 2026-12-03):\nRecord: 10-1\nCurren
+ t playoff seed: No. 1 (provisional)\nSource: https://www.espn.com/nfl/game
+ /_/gameId/401873095/49ers-giants
 END:VEVENT
 BEGIN:VEVENT
 UID:football-calendar-nfl-401873105@local
-DTSTAMP:20261126T010157Z
-LAST-MODIFIED:20261126T010157Z
-SEQUENCE:6
+DTSTAMP:20261203T185431Z
+LAST-MODIFIED:20261203T185431Z
+SEQUENCE:7
 SUMMARY:Buffalo Bills at New England Patriots
 TRANSP:TRANSPARENT
 CATEGORIES:Football\,nfl\,New England Patriots
@@ -678,15 +678,15 @@ DTEND:20261207T004000Z
 LOCATION:Gillette Stadium\, Foxborough\, MA\, USA
 URL:https://www.espn.com/nfl/game/_/gameId/401873105/bills-patriots
 DESCRIPTION:Regular Season • Week 13\nHome\nVenue: Gillette Stadium\nTV/s
- tream: CBS\nNFL playoff picture (updated 2026-11-25):\nRecord: 5-5\nCurren
- t playoff seed: No. 8 (provisional)\nSource: https://www.espn.com/nfl/game
+ tream: CBS\nNFL playoff picture (updated 2026-12-03):\nRecord: 6-5\nCurren
+ t playoff seed: No. 7 (provisional)\nSource: https://www.espn.com/nfl/game
  /_/gameId/401873105/bills-patriots
 END:VEVENT
 BEGIN:VEVENT
 UID:football-calendar-nfl-401873109@local
-DTSTAMP:20261126T010157Z
-LAST-MODIFIED:20261126T010157Z
-SEQUENCE:5
+DTSTAMP:20261203T185431Z
+LAST-MODIFIED:20261203T185431Z
+SEQUENCE:6
 SUMMARY:Minnesota Vikings at New England Patriots
 TRANSP:TRANSPARENT
 CATEGORIES:Football\,nfl\,New England Patriots
@@ -695,15 +695,15 @@ DTEND:20261211T043000Z
 LOCATION:Gillette Stadium\, Foxborough\, MA\, USA
 URL:https://www.espn.com/nfl/game/_/gameId/401873109/vikings-patriots
 DESCRIPTION:Regular Season • Week 14\nHome\nVenue: Gillette Stadium\nTV/s
- tream: Prime Video\nNFL playoff picture (updated 2026-11-25):\nRecord: 5-5
- \nCurrent playoff seed: No. 8 (provisional)\nSource: https://www.espn.com/
+ tream: Prime Video\nNFL playoff picture (updated 2026-12-03):\nRecord: 6-5
+ \nCurrent playoff seed: No. 7 (provisional)\nSource: https://www.espn.com/
  nfl/game/_/gameId/401873109/vikings-patriots
 END:VEVENT
 BEGIN:VEVENT
 UID:football-calendar-nfl-401873120@local
-DTSTAMP:20261126T010157Z
-LAST-MODIFIED:20261126T010157Z
-SEQUENCE:6
+DTSTAMP:20261203T185431Z
+LAST-MODIFIED:20261203T185431Z
+SEQUENCE:7
 SUMMARY:Los Angeles Rams at San Francisco 49ers
 TRANSP:TRANSPARENT
 CATEGORIES:Football\,nfl\,San Francisco 49ers
@@ -712,15 +712,15 @@ DTEND:20261214T004000Z
 LOCATION:Levi's Stadium\, Santa Clara\, CA\, USA
 URL:https://www.espn.com/nfl/game/_/gameId/401873120/rams-49ers
 DESCRIPTION:Regular Season • Week 14\nHome\nVenue: Levi's Stadium\nTV/str
- eam: Fox\nNFL playoff picture (updated 2026-11-25):\nRecord: 9-1\nCurrent 
- playoff seed: No. 1 (provisional)\nSource: https://www.espn.com/nfl/game/_
- /gameId/401873120/rams-49ers
+ eam: Fox\nNFL playoff picture (updated 2026-12-03):\nRecord: 10-1\nCurrent
+  playoff seed: No. 1 (provisional)\nSource: https://www.espn.com/nfl/game/
+ _/gameId/401873120/rams-49ers
 END:VEVENT
 BEGIN:VEVENT
 UID:football-calendar-nfl-401873124@local
-DTSTAMP:20261126T010157Z
-LAST-MODIFIED:20261126T010157Z
-SEQUENCE:4
+DTSTAMP:20261203T185431Z
+LAST-MODIFIED:20261203T185431Z
+SEQUENCE:5
 SUMMARY:San Francisco 49ers at Los Angeles Chargers
 TRANSP:TRANSPARENT
 CATEGORIES:Football\,nfl\,San Francisco 49ers
@@ -729,15 +729,15 @@ DTEND:20261218T043000Z
 LOCATION:SoFi Stadium\, Inglewood\, CA\, USA
 URL:https://www.espn.com/nfl/game/_/gameId/401873124/49ers-chargers
 DESCRIPTION:Regular Season • Week 15\nAway\nVenue: SoFi Stadium\nTV/strea
- m: Prime Video\nNFL playoff picture (updated 2026-11-25):\nRecord: 9-1\nCu
- rrent playoff seed: No. 1 (provisional)\nSource: https://www.espn.com/nfl/
- game/_/gameId/401873124/49ers-chargers
+ m: Prime Video\nNFL playoff picture (updated 2026-12-03):\nRecord: 10-1\nC
+ urrent playoff seed: No. 1 (provisional)\nSource: https://www.espn.com/nfl
+ /game/_/gameId/401873124/49ers-chargers
 END:VEVENT
 BEGIN:VEVENT
 UID:football-calendar-nfl-401873139@local
-DTSTAMP:20261126T010157Z
-LAST-MODIFIED:20261126T010157Z
-SEQUENCE:5
+DTSTAMP:20261203T185431Z
+LAST-MODIFIED:20261203T185431Z
+SEQUENCE:6
 SUMMARY:New England Patriots at Kansas City Chiefs
 TRANSP:TRANSPARENT
 CATEGORIES:Football\,nfl\,New England Patriots
@@ -746,15 +746,15 @@ DTEND:20261222T043000Z
 LOCATION:Arrowhead Stadium\, Kansas City\, MO\, USA
 URL:https://www.espn.com/nfl/game/_/gameId/401873139/patriots-chiefs
 DESCRIPTION:Regular Season • Week 15\nAway\nVenue: Arrowhead Stadium\nTV/
- stream: ESPN\, ABC\nNFL playoff picture (updated 2026-11-25):\nRecord: 5-5
- \nCurrent playoff seed: No. 8 (provisional)\nSource: https://www.espn.com/
+ stream: ESPN\, ABC\nNFL playoff picture (updated 2026-12-03):\nRecord: 6-5
+ \nCurrent playoff seed: No. 7 (provisional)\nSource: https://www.espn.com/
  nfl/game/_/gameId/401873139/patriots-chiefs
 END:VEVENT
 BEGIN:VEVENT
 UID:football-calendar-nfl-401873151@local
-DTSTAMP:20260916T213036Z
-LAST-MODIFIED:20260916T213036Z
-SEQUENCE:3
+DTSTAMP:20261203T185431Z
+LAST-MODIFIED:20261203T185431Z
+SEQUENCE:4
 SUMMARY:New England Patriots at New York Jets
 TRANSP:TRANSPARENT
 CATEGORIES:Football\,nfl\,New England Patriots
@@ -763,14 +763,15 @@ DTEND:20261227T211500Z
 LOCATION:MetLife Stadium\, East Rutherford\, NJ\, USA
 URL:https://www.espn.com/nfl/game/_/gameId/401873151/patriots-jets
 DESCRIPTION:Regular Season • Week 16\nAway\nVenue: MetLife Stadium\nTV/st
- ream: CBS\nSource: https://www.espn.com/nfl/game/_/gameId/401873151/patrio
- ts-jets
+ ream: CBS\nNFL playoff picture (updated 2026-12-03):\nRecord: 6-5\nCurrent
+  playoff seed: No. 7 (provisional)\nSource: https://www.espn.com/nfl/game/
+ _/gameId/401873151/patriots-jets
 END:VEVENT
 BEGIN:VEVENT
 UID:football-calendar-nfl-401873153@local
-DTSTAMP:20260916T213036Z
-LAST-MODIFIED:20260916T213036Z
-SEQUENCE:4
+DTSTAMP:20261203T185431Z
+LAST-MODIFIED:20261203T185431Z
+SEQUENCE:5
 SUMMARY:San Francisco 49ers at Kansas City Chiefs
 TRANSP:TRANSPARENT
 CATEGORIES:Football\,nfl\,San Francisco 49ers
@@ -779,8 +780,9 @@ DTEND:20261228T004000Z
 LOCATION:Arrowhead Stadium\, Kansas City\, MO\, USA
 URL:https://www.espn.com/nfl/game/_/gameId/401873153/49ers-chiefs
 DESCRIPTION:Regular Season • Week 16\nAway\nVenue: Arrowhead Stadium\nTV/
- stream: CBS\nSource: https://www.espn.com/nfl/game/_/gameId/401873153/49er
- s-chiefs
+ stream: CBS\nNFL playoff picture (updated 2026-12-03):\nRecord: 10-1\nCurr
+ ent playoff seed: No. 1 (provisional)\nSource: https://www.espn.com/nfl/ga
+ me/_/gameId/401873153/49ers-chiefs
 END:VEVENT
 BEGIN:VEVENT
 UID:football-calendar-nfl-401873157@local

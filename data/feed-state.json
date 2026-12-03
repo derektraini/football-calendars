@@ -42,19 +42,19 @@
     "sequence": 6
   },
   "football-calendar-college-football-osu-7758fb4b98f39a2a@local": {
-    "fingerprint": "94a653a628fbd9f30bbe4c71694035ccad090402aef03dff660d4142a64c239b",
+    "fingerprint": "2501ee10d1ff91c295b1b82b88461c3769a70cf031b8be9a9953a58fb8dbfd69",
     "identity": {
       "opponent": "michigan",
       "season": 2026
     },
-    "modified": "20261104T224141Z",
+    "modified": "20261203T185431Z",
     "ranking_snapshot": {
       "opponent_rank": null,
       "rank": null,
       "rank_source": null
     },
     "schedule_id": "osu-7758fb4b98f39a2a",
-    "sequence": 12
+    "sequence": 13
   },
   "football-calendar-college-football-osu-9454bba023f86e90@local": {
     "fingerprint": "f82f2f82999cbdaccada102d4a9ebc15490f664a25bc93560c053431d9832274",
@@ -279,44 +279,44 @@
     "sequence": 4
   },
   "football-calendar-nfl-401873095@local": {
-    "fingerprint": "6a78e6d485ef94f842c389046f68a95cbd0977e715dcd514200fa2a209790b6e",
-    "modified": "20261126T010157Z",
-    "sequence": 7
+    "fingerprint": "8b8ea60e4b42844f3cac7f0b3b80a3047e450b6017d65d24b58bd037c219cae5",
+    "modified": "20261203T185431Z",
+    "sequence": 8
   },
   "football-calendar-nfl-401873105@local": {
-    "fingerprint": "8679207c6d888a5db2f686e4b33fc8227de0ef917a041f5787203796f80a225e",
-    "modified": "20261126T010157Z",
-    "sequence": 6
+    "fingerprint": "f82d2cb90475857143286d1948f870d90ffccd95f1cfad98aafc35480323770d",
+    "modified": "20261203T185431Z",
+    "sequence": 7
   },
   "football-calendar-nfl-401873109@local": {
-    "fingerprint": "77196e939701c7c214ef0e9117cf2f02a818b0fee9870481a03c5e20d45d1ff2",
-    "modified": "20261126T010157Z",
-    "sequence": 5
-  },
-  "football-calendar-nfl-401873120@local": {
-    "fingerprint": "244aaef301ca87ee02246d04d6838e3bfeeb9986beb896235346fce2274ce5b8",
-    "modified": "20261126T010157Z",
+    "fingerprint": "e2ce0567f980a2a45f8d49931187a63e34ad5e4b7cd606d1566604ffde99cc40",
+    "modified": "20261203T185431Z",
     "sequence": 6
   },
-  "football-calendar-nfl-401873124@local": {
-    "fingerprint": "e57fda7b2fd7e9e5d33ae8a96c137b9c920c4671368c1111c30dda459553859f",
-    "modified": "20261126T010157Z",
-    "sequence": 4
+  "football-calendar-nfl-401873120@local": {
+    "fingerprint": "e3957fd5e3bf24ed358d88a0a22f0a16fbeee6ba78537b7a18d276caa4c27e6a",
+    "modified": "20261203T185431Z",
+    "sequence": 7
   },
-  "football-calendar-nfl-401873139@local": {
-    "fingerprint": "69a6384e8df053b1526edc85e307a7226d28c5ed439562ae3be8c912b99bdd89",
-    "modified": "20261126T010157Z",
+  "football-calendar-nfl-401873124@local": {
+    "fingerprint": "ca17ecf380efef1e8f35dc6f59ee051abd0f412ceb1331fd272c4d841c1fdeb4",
+    "modified": "20261203T185431Z",
     "sequence": 5
   },
+  "football-calendar-nfl-401873139@local": {
+    "fingerprint": "d8c82627a9a040b9cfcdfd2b2b4c2dffed59775da4418dc95b7c36de3749bdcd",
+    "modified": "20261203T185431Z",
+    "sequence": 6
+  },
   "football-calendar-nfl-401873151@local": {
-    "fingerprint": "62f28c14d3342a37c5f61ce06c5fc056f84c383d56e5ef1a29410b2f0686e60d",
-    "modified": "20260916T213036Z",
-    "sequence": 3
+    "fingerprint": "ff025f2a9200da98cc7292afb40037d9eab1cf46dcf41682a7851df36d6e1d56",
+    "modified": "20261203T185431Z",
+    "sequence": 4
   },
   "football-calendar-nfl-401873153@local": {
-    "fingerprint": "efe713dc734aa616c59f7497ed2f6edecf6749bb93541a21847e255e66601961",
-    "modified": "20260916T213036Z",
-    "sequence": 4
+    "fingerprint": "60a830bc9ac52f78244510e81671fd2d25f47080275943440942523a013efa22",
+    "modified": "20261203T185431Z",
+    "sequence": 5
   },
   "football-calendar-nfl-401873157@local": {
     "fingerprint": "42e3810c45448a2ea5d7a1063769f20f38e49c352062624ba57bd25dc7bdfece",
