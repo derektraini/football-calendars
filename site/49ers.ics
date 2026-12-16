@@ -249,9 +249,9 @@ DESCRIPTION:Regular Season • Week 13\nAway\nVenue: MetLife Stadium\nTV/st
 END:VEVENT
 BEGIN:VEVENT
 UID:football-calendar-nfl-401873120@local
-DTSTAMP:20261210T065834Z
-LAST-MODIFIED:20261210T065834Z
-SEQUENCE:8
+DTSTAMP:20261216T232805Z
+LAST-MODIFIED:20261216T232805Z
+SEQUENCE:9
 SUMMARY:Los Angeles Rams at San Francisco 49ers
 TRANSP:TRANSPARENT
 CATEGORIES:Football\,nfl\,San Francisco 49ers
@@ -260,15 +260,14 @@ DTEND:20261214T004000Z
 LOCATION:Levi's Stadium\, Santa Clara\, CA\, USA
 URL:https://www.espn.com/nfl/game/_/gameId/401873120/rams-49ers
 DESCRIPTION:Regular Season • Week 14\nHome\nVenue: Levi's Stadium\nTV/str
- eam: Fox\nNFL playoff picture (updated 2026-12-09):\nRecord: 11-1\nCurrent
-  playoff seed: No. 1 (provisional)\nSource: https://www.espn.com/nfl/game/
- _/gameId/401873120/rams-49ers
+ eam: Fox\nSource: https://www.espn.com/nfl/game/_/gameId/401873120/rams-49
+ ers
 END:VEVENT
 BEGIN:VEVENT
 UID:football-calendar-nfl-401873124@local
-DTSTAMP:20261210T065834Z
-LAST-MODIFIED:20261210T065834Z
-SEQUENCE:6
+DTSTAMP:20261216T232805Z
+LAST-MODIFIED:20261216T232805Z
+SEQUENCE:7
 SUMMARY:San Francisco 49ers at Los Angeles Chargers
 TRANSP:TRANSPARENT
 CATEGORIES:Football\,nfl\,San Francisco 49ers
@@ -277,15 +276,15 @@ DTEND:20261218T043000Z
 LOCATION:SoFi Stadium\, Inglewood\, CA\, USA
 URL:https://www.espn.com/nfl/game/_/gameId/401873124/49ers-chargers
 DESCRIPTION:Regular Season • Week 15\nAway\nVenue: SoFi Stadium\nTV/strea
- m: Prime Video\nNFL playoff picture (updated 2026-12-09):\nRecord: 11-1\nC
- urrent playoff seed: No. 1 (provisional)\nSource: https://www.espn.com/nfl
- /game/_/gameId/401873124/49ers-chargers
+ m: Prime Video\nNFL playoff picture (updated 2026-12-16):\nRecord: 12-1\nC
+ urrent playoff seed: No. 1 (provisional)\nStatus: Clinched Division\nSourc
+ e: https://www.espn.com/nfl/game/_/gameId/401873124/49ers-chargers
 END:VEVENT
 BEGIN:VEVENT
 UID:football-calendar-nfl-401873153@local
-DTSTAMP:20261210T065834Z
-LAST-MODIFIED:20261210T065834Z
-SEQUENCE:6
+DTSTAMP:20261216T232805Z
+LAST-MODIFIED:20261216T232805Z
+SEQUENCE:7
 SUMMARY:San Francisco 49ers at Kansas City Chiefs
 TRANSP:TRANSPARENT
 CATEGORIES:Football\,nfl\,San Francisco 49ers
@@ -294,15 +293,15 @@ DTEND:20261228T004000Z
 LOCATION:Arrowhead Stadium\, Kansas City\, MO\, USA
 URL:https://www.espn.com/nfl/game/_/gameId/401873153/49ers-chiefs
 DESCRIPTION:Regular Season • Week 16\nAway\nVenue: Arrowhead Stadium\nTV/
- stream: CBS\nNFL playoff picture (updated 2026-12-09):\nRecord: 11-1\nCurr
- ent playoff seed: No. 1 (provisional)\nSource: https://www.espn.com/nfl/ga
- me/_/gameId/401873153/49ers-chiefs
+ stream: CBS\nNFL playoff picture (updated 2026-12-16):\nRecord: 12-1\nCurr
+ ent playoff seed: No. 1 (provisional)\nStatus: Clinched Division\nSource: 
+ https://www.espn.com/nfl/game/_/gameId/401873153/49ers-chiefs
 END:VEVENT
 BEGIN:VEVENT
 UID:football-calendar-nfl-401873170@local
-DTSTAMP:20261210T065834Z
-LAST-MODIFIED:20261210T065834Z
-SEQUENCE:4
+DTSTAMP:20261216T232805Z
+LAST-MODIFIED:20261216T232805Z
+SEQUENCE:5
 SUMMARY:Philadelphia Eagles at San Francisco 49ers
 TRANSP:TRANSPARENT
 CATEGORIES:Football\,nfl\,San Francisco 49ers
@@ -311,15 +310,15 @@ DTEND:20270104T043500Z
 LOCATION:Levi's Stadium\, Santa Clara\, CA\, USA
 URL:https://www.espn.com/nfl/game/_/gameId/401873170/eagles-49ers
 DESCRIPTION:Regular Season • Week 17\nHome\nVenue: Levi's Stadium\nTV/str
- eam: NBC\nNFL playoff picture (updated 2026-12-09):\nRecord: 11-1\nCurrent
-  playoff seed: No. 1 (provisional)\nSource: https://www.espn.com/nfl/game/
- _/gameId/401873170/eagles-49ers
+ eam: NBC\nNFL playoff picture (updated 2026-12-16):\nRecord: 12-1\nCurrent
+  playoff seed: No. 1 (provisional)\nStatus: Clinched Division\nSource: htt
+ ps://www.espn.com/nfl/game/_/gameId/401873170/eagles-49ers
 END:VEVENT
 BEGIN:VEVENT
 UID:football-calendar-nfl-401873184@local
-DTSTAMP:20261014T204650Z
-LAST-MODIFIED:20261014T204650Z
-SEQUENCE:4
+DTSTAMP:20261216T232805Z
+LAST-MODIFIED:20261216T232805Z
+SEQUENCE:5
 SUMMARY:San Francisco 49ers at Arizona Cardinals — Kickoff TBD
 TRANSP:TRANSPARENT
 CATEGORIES:Football\,nfl\,San Francisco 49ers
@@ -327,9 +326,10 @@ DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 LOCATION:State Farm Stadium\, Glendale\, AZ\, USA
 URL:https://www.espn.com/nfl/game/_/gameId/401873184/49ers-cardinals
-DESCRIPTION:Regular Season • Week 18\nAway\nVenue: State Farm Stadium\nKi
- ckoff is not confirmed\; this all-day placeholder will become a timed even
- t when announced.\nSource: https://www.espn.com/nfl/game/_/gameId/40187318
- 4/49ers-cardinals
+DESCRIPTION:Regular Season • Week 18\nAway\nVenue: State Farm Stadium\nNF
+ L playoff picture (updated 2026-12-16):\nRecord: 12-1\nCurrent playoff see
+ d: No. 1 (provisional)\nStatus: Clinched Division\nKickoff is not confirme
+ d\; this all-day placeholder will become a timed event when announced.\nSo
+ urce: https://www.espn.com/nfl/game/_/gameId/401873184/49ers-cardinals
 END:VEVENT
 END:VCALENDAR

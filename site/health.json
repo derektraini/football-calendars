@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-10T06:58:34+00:00",
+  "generatedAt": "2026-12-16T23:28:05+00:00",
   "events": 52,
   "source": "live",
   "files": {
     "ohio-state.ics": "80858949c9829e87d69ecfa9f6856aaf9c77bf7cf9c4d666fe35c49fb549b2c7",
-    "49ers.ics": "2c692dc9b51ae2bce04409ec301213c52f6f762576fe3f905ab89c478b361fa4",
-    "patriots.ics": "761260517c23eb7a7a18a6ed8291486d4668f737863bba6eb7de5c4e14b49915",
-    "football.ics": "50b84368087e6733c1c4c8e7d2a375e92746b5f3872af2f63c2e156888475940"
+    "49ers.ics": "fad5e90af8a4dc8b485a0dd8a9decd350b52edbd83131610e919d7b8c5e32f83",
+    "patriots.ics": "a690a595e286bfc76098e0422885d3b1389c5d411f46c1e969450c8db5554fa8",
+    "football.ics": "edab5f214cd269ece5d7de88ecdcf31b5a704fd0b3d63a8a64f53845cc6e57f9"
   }
 }

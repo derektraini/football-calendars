@@ -249,9 +249,9 @@ DESCRIPTION:Regular Season • Week 13\nHome\nVenue: Gillette Stadium\nTV/s
 END:VEVENT
 BEGIN:VEVENT
 UID:football-calendar-nfl-401873109@local
-DTSTAMP:20261210T065834Z
-LAST-MODIFIED:20261210T065834Z
-SEQUENCE:7
+DTSTAMP:20261216T232805Z
+LAST-MODIFIED:20261216T232805Z
+SEQUENCE:8
 SUMMARY:Minnesota Vikings at New England Patriots
 TRANSP:TRANSPARENT
 CATEGORIES:Football\,nfl\,New England Patriots
@@ -260,15 +260,14 @@ DTEND:20261211T043000Z
 LOCATION:Gillette Stadium\, Foxborough\, MA\, USA
 URL:https://www.espn.com/nfl/game/_/gameId/401873109/vikings-patriots
 DESCRIPTION:Regular Season • Week 14\nHome\nVenue: Gillette Stadium\nTV/s
- tream: Prime Video\nNFL playoff picture (updated 2026-12-09):\nRecord: 7-5
- \nCurrent playoff seed: No. 7 (provisional)\nSource: https://www.espn.com/
- nfl/game/_/gameId/401873109/vikings-patriots
+ tream: Prime Video\nSource: https://www.espn.com/nfl/game/_/gameId/4018731
+ 09/vikings-patriots
 END:VEVENT
 BEGIN:VEVENT
 UID:football-calendar-nfl-401873139@local
-DTSTAMP:20261210T065834Z
-LAST-MODIFIED:20261210T065834Z
-SEQUENCE:7
+DTSTAMP:20261216T232805Z
+LAST-MODIFIED:20261216T232805Z
+SEQUENCE:8
 SUMMARY:New England Patriots at Kansas City Chiefs
 TRANSP:TRANSPARENT
 CATEGORIES:Football\,nfl\,New England Patriots
@@ -277,15 +276,15 @@ DTEND:20261222T043000Z
 LOCATION:Arrowhead Stadium\, Kansas City\, MO\, USA
 URL:https://www.espn.com/nfl/game/_/gameId/401873139/patriots-chiefs
 DESCRIPTION:Regular Season • Week 15\nAway\nVenue: Arrowhead Stadium\nTV/
- stream: ESPN\, ABC\nNFL playoff picture (updated 2026-12-09):\nRecord: 7-5
- \nCurrent playoff seed: No. 7 (provisional)\nSource: https://www.espn.com/
+ stream: ESPN\, ABC\nNFL playoff picture (updated 2026-12-16):\nRecord: 7-6
+ \nCurrent playoff seed: No. 8 (provisional)\nSource: https://www.espn.com/
  nfl/game/_/gameId/401873139/patriots-chiefs
 END:VEVENT
 BEGIN:VEVENT
 UID:football-calendar-nfl-401873151@local
-DTSTAMP:20261210T065834Z
-LAST-MODIFIED:20261210T065834Z
-SEQUENCE:5
+DTSTAMP:20261216T232805Z
+LAST-MODIFIED:20261216T232805Z
+SEQUENCE:6
 SUMMARY:New England Patriots at New York Jets
 TRANSP:TRANSPARENT
 CATEGORIES:Football\,nfl\,New England Patriots
@@ -294,15 +293,15 @@ DTEND:20261227T211500Z
 LOCATION:MetLife Stadium\, East Rutherford\, NJ\, USA
 URL:https://www.espn.com/nfl/game/_/gameId/401873151/patriots-jets
 DESCRIPTION:Regular Season • Week 16\nAway\nVenue: MetLife Stadium\nTV/st
- ream: CBS\nNFL playoff picture (updated 2026-12-09):\nRecord: 7-5\nCurrent
-  playoff seed: No. 7 (provisional)\nSource: https://www.espn.com/nfl/game/
+ ream: CBS\nNFL playoff picture (updated 2026-12-16):\nRecord: 7-6\nCurrent
+  playoff seed: No. 8 (provisional)\nSource: https://www.espn.com/nfl/game/
  _/gameId/401873151/patriots-jets
 END:VEVENT
 BEGIN:VEVENT
 UID:football-calendar-nfl-401873157@local
-DTSTAMP:20261210T065834Z
-LAST-MODIFIED:20261210T065834Z
-SEQUENCE:5
+DTSTAMP:20261216T232805Z
+LAST-MODIFIED:20261216T232805Z
+SEQUENCE:6
 SUMMARY:Denver Broncos at New England Patriots — Kickoff TBD
 TRANSP:TRANSPARENT
 CATEGORIES:Football\,nfl\,New England Patriots
@@ -311,16 +310,16 @@ DTEND;VALUE=DATE:20270104
 LOCATION:Gillette Stadium\, Foxborough\, MA\, USA
 URL:https://www.espn.com/nfl/game/_/gameId/401873157/broncos-patriots
 DESCRIPTION:Regular Season • Week 17\nHome\nVenue: Gillette Stadium\nNFL 
- playoff picture (updated 2026-12-09):\nRecord: 7-5\nCurrent playoff seed: 
- No. 7 (provisional)\nKickoff is not confirmed\; this all-day placeholder w
+ playoff picture (updated 2026-12-16):\nRecord: 7-6\nCurrent playoff seed: 
+ No. 8 (provisional)\nKickoff is not confirmed\; this all-day placeholder w
  ill become a timed event when announced.\nSource: https://www.espn.com/nfl
  /game/_/gameId/401873157/broncos-patriots
 END:VEVENT
 BEGIN:VEVENT
 UID:football-calendar-nfl-401873180@local
-DTSTAMP:20261014T204650Z
-LAST-MODIFIED:20261014T204650Z
-SEQUENCE:4
+DTSTAMP:20261216T232805Z
+LAST-MODIFIED:20261216T232805Z
+SEQUENCE:5
 SUMMARY:Miami Dolphins at New England Patriots — Kickoff TBD
 TRANSP:TRANSPARENT
 CATEGORIES:Football\,nfl\,New England Patriots
@@ -328,9 +327,10 @@ DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 LOCATION:Gillette Stadium\, Foxborough\, MA\, USA
 URL:https://www.espn.com/nfl/game/_/gameId/401873180/dolphins-patriots
-DESCRIPTION:Regular Season • Week 18\nHome\nVenue: Gillette Stadium\nKick
- off is not confirmed\; this all-day placeholder will become a timed event 
- when announced.\nSource: https://www.espn.com/nfl/game/_/gameId/401873180/
- dolphins-patriots
+DESCRIPTION:Regular Season • Week 18\nHome\nVenue: Gillette Stadium\nNFL 
+ playoff picture (updated 2026-12-16):\nRecord: 7-6\nCurrent playoff seed: 
+ No. 8 (provisional)\nKickoff is not confirmed\; this all-day placeholder w
+ ill become a timed event when announced.\nSource: https://www.espn.com/nfl
+ /game/_/gameId/401873180/dolphins-patriots
 END:VEVENT
 END:VCALENDAR
